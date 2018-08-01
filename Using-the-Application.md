@@ -23,7 +23,8 @@ the assets that will be displayed on your rich presence
 After following the steps above you should be having your<br>
 Client Id and the assets keys<Br>
 Using the app is simple and easy, you just need to:
-1. Paste the Client Id to it's text field
-2. Enter your details (optional)
-3. Type the image key<br><br>
+1. Download the app from [releases](https://github.com/Bumbleboss/custom-rpc-java/releases) and run it
+2. Paste the Client Id to its text field
+3. Enter your details (optional)
+4. Type the image key<br><br>
 ![using_app.gif](https://i.imgur.com/tM6yIJK.gif)
